@@ -50,5 +50,5 @@ Analisi focalizzata sulla fidelizzazione dei pazienti e sul monitoraggio delle p
 1.  Esegui lo script Python per resettare e popolare il Data Warehouse locale:
     ```bash
     python studiomedico_powerBI.py
-    ```
+    ```'
 2.  Apri il file `snowflake_dw_esame.pbix` in Power BI Desktop per esplorare i grafici interattivi e il modello dati.
